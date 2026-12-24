@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My DevOps Journey</title>
+    <style>
+        body {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            padding-top: 100px;
+        }
+        h1 {
+            color: #38bdf8;
+        }
+        #caption {
+            font-size: 26px;
+            margin: 40px;
+            color: #4ade80;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>My DevOps Journey</h1>
+    <h3>Git | GitHub | AWS EC2</h3>
+
+    <p id="caption"></p>
+
+    <p>Version 1.0</p>
+    <p>Developed by Prem Kumar</p>
+
+    <script>
+        const captions = [
+            "Learn something new every day",
+            "Start small, dream big",
+            "Consistency is the key to success",
+            "Never stop learning"
+        ];
+
+        let i = 0;
+
+        function showCaption() {
+            document.getElementById("caption")
+                .textContent = captions[i];
+
+            i = (i + 1) % captions.length;
+        }
+
+        showCaption();
+        setInterval(showCaption, 3000);
+    </script>
+
+</body>
+</html>
